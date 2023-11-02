@@ -4,8 +4,7 @@ Welcome to the Ethical Hacking Capstone wiki!
 | ------------- | 
 | [Project Board](https://github.com/users/FlameSpyro/projects/1) |
 | [Milestones](https://github.com/FlameSpyro/EthicalHacking_Capstone/milestones?with_issues=no) |
-| [References]()  |  
-| [Topic Decomposition]()  |
-| [Project Board]() |
+| [References](https://github.com/FlameSpyro/EthicalHacking_Capstone/wiki/References)  |  
+| [Topic Decomposition](https://github.com/FlameSpyro/EthicalHacking_Capstone/wiki/Topic-Decomposition)  |
 | [Weekly Reflection]()  |
 | [Meeting Debriefing]()  |
