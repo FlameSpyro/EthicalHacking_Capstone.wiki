@@ -8,3 +8,6 @@ Welcome to the Ethical Hacking Capstone wiki!
 | [Topic Decomposition](https://github.com/FlameSpyro/EthicalHacking_Capstone/wiki/Topic-Decomposition)  |
 | [Weekly Reflection](https://github.com/FlameSpyro/EthicalHacking_Capstone/wiki/Weekly-logs)  |
 | [Meeting Debriefing]()  |
+| [Demo Video]()  |
+| [Demo Chart]()  |
+| [Demo Breakdown]()  |
